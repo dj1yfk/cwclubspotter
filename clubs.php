@@ -1,6 +1,6 @@
 <?php
 
-$clubs = Array("CWOPS", "FISTS", "FOC", "HSC", "VHSC", "SHSC", "EHSC", "SKCC", "AGCW", "NAQCC", "BUG", "RCWC", "LIDS", "NRR", "QRPARCI", "CWJF", "TORCW", "SOC", "UFT", "ECWARC", "LICW", "EACW", "MF", "A1C", "NTC", "MORSE", "4SQRP", "30CW", "SPCWC", "HTC", "UQRQC", "GPCW", "MCARI", "SMHSC", "OECWG", "CFO", "CFT", "FOCN", "QRQCREW", "DOGDAY");
+$clubs = Array("CWOPS", "FISTS", "FOC", "HSC", "VHSC", "SHSC", "EHSC", "SKCC", "AGCW", "NAQCC", "BUG", "RCWC", "LIDS", "NRR", "QRPARCI", "CWJF", "TORCW", "SOC", "UFT", "ECWARC", "LICW", "EACW", "MF", "A1C", "NTC", "MORSE", "4SQRP", "30CW", "SPCWC", "HTC", "UQRQC", "GPCW", "MCARI", "SMHSC", "OECWG", "CFO", "CFT", "FOCN", "QRQCREW", "DOGDAY", "FPQRP");
 
 $clubabbr["CWOPS"] = "CWops";
 $clubname["CWOPS"] = "CW Operators’ Club";
@@ -161,4 +161,8 @@ $clubweb["QRQCREW"] = "https://www.qrqcrew.club/";
 $clubabbr["DOGDAY"] = "DOGDAY";
 $clubname["DOGDAY"] = "Dog Day Telegraphy Club";
 $clubweb["DOGDAY"] = "https://dogdaytelegraphy.org/";
+
+$clubabbr["FPQRP"] = "FPQRP";
+$clubname["FPQRP"] = "Flying Pigs QRP Club";
+$clubweb["FPQRP"] = "https://www.fpqrp.org/";
 ?>

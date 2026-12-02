@@ -16,9 +16,10 @@ foreach ($clubs as $c) {
 
 <table>
 <tr><th>Date</th><th>Change</th></tr>
-<tr><td>03-Oct-2026</td><td>Add "Dog Day Telegraphy Club" (tnx YL3JD)</td></tr>
-<tr><td>10-May-2026</td><td>Add names of CWops member to hover/mouseover - tnx W6TN</td></tr>
-<tr><td>24-Dec-2025</td><td>Add QRQ Crew as a new club (tnx K4MW)</td></tr>
+<tr><td>02-Dec-2026</td><td>Added "The Flying Pigs QRP Club" (tnx K3TEA/KF8FCC)</td></tr>
+<tr><td>03-Oct-2026</td><td>Added "Dog Day Telegraphy Club" (tnx YL3JD)</td></tr>
+<tr><td>10-May-2026</td><td>Added names of CWops member to hover/mouseover - tnx W6TN</td></tr>
+<tr><td>24-Dec-2025</td><td>Added QRQ Crew as a new club (tnx K4MW)</td></tr>
 <tr><td>9-Dec-2025</td><td>Added FOCN (FOC Nominees) as a new "club"</td></tr>
 <tr><td>6-Apr-2025</td><td>Added new club: CFT (French Télégraphic Club) - tnx ON4LDL</td></tr>
 <tr><td>22-Jan-2025</td><td>Spot fetch interval can be changed (30/60/120/180s) - tnx F5IJO</td></tr>

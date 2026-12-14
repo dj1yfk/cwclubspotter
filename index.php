@@ -25,7 +25,7 @@ include_once("clubs.php");
 <audio id="cwplayer"></audio>
 <h1>CW Club RBN Spotter</h1>
 
-<p>The table shows recent RBN spots of (optionally filtered by CW club members) in a dynamically updated
+<p>The table shows recent RBN spots (optionally filtered by CW club members) in a dynamically updated
 bandmap (also available via telnet).
 See <a href="info">here</a> for more info. &nbsp; <span style="color:red;"></span> <span id="upd"></span></p>
 
